@@ -39,7 +39,7 @@ http://150.138.8.143/00/SNM/CHANNEL00000350/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL00000351/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" group-title="4K",CCTV4K
-rtsp://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil
+http://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视" group-title="卫视;4K",山东卫视4K
 rtsp://150.138.8.132/PLTV/88888888/224/3221227442/527218192.smil
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视" group-title="卫视;4K",北京卫视4K
